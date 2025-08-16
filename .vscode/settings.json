@@ -1,0 +1,18 @@
+{
+    "AVR.reporter.arguments": [
+        "-C"
+    ],
+    "AVR.source.compiler": "D:\\Programming\\Software\\avr8-gnu-toolchain-3.7.0.1796-win32.any.x86_64\\avr8-gnu-toolchain-win32_x86_64\\bin\\avr-gcc.exe",
+    "AVR.programmer.tool": "D:\\Programming\\Software\\AVRdude_prog\\avrdude.exe",
+    "AVR.source.libraries": [],
+    "AVR.device.type": "attiny85",
+    "AVR.device.frequency": 8000000,
+    "AVR.programmer.type": "usbasp",
+    "AVR.programmer.port": "3",
+    "AVR.programmer.rate": 115200,
+    "files.associations": {
+        "my_millis.h": "c",
+        "stdbool.h": "c",
+        "io.h": "c"
+    }
+}
